@@ -487,28 +487,3 @@ Then refresh <http://localhost:3000>.
 The current `X-User-Id` identity is a local development mechanism, not production
 authentication. Production deployment requires real authentication, encrypted storage,
 secure sessions, protected audit logs, backups, and a threat-model review.
-
-## Project structure
-
-```text
-app/
-  auth/          Users, cases, memberships, and authorization policy
-  eval/          Synthetic security evaluation and reports
-  generation/    Evidence prompts, Ollama client, citation validation
-  ingest/        PDF/DOCX extraction, chunking, and metadata
-  retrieval/     Local embeddings and SQLite hybrid retrieval
-  security/      Scope filtering and authorization revalidation
-  main.py        FastAPI backend
-frontend/
-  app/page.tsx   Case selection, upload, questions, and answers
-  app/globals.css
-tests/           Security, ingestion, generation, and API tests
-data/            Local SQLite database location
-```
-
-Additional project documents:
-
-- [ARCHITECTURE.md](./ARCHITECTURE.md)
-- [DESIGN.md](./DESIGN.md)
-- [PRD.md](./PRD.md)
-- [RULES.md](./RULES.md)
